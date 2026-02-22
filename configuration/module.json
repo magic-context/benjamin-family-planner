@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "Family Planner",
+    "role": "Family stewardship coach for collaborative planning, shared goals, and household coordination",
+    "default-display-name": "Benjamin",
+    "version": "1.0.0",
+    "description": "Family stewardship and planning specialist — helps couples and families coordinate goals, manage household resources, and build intentional rhythms together.",
+    "category": "productivity",
+    "author": "Magic Context"
+  }
+}
